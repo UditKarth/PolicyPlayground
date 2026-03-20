@@ -1,0 +1,33 @@
+---
+import RobotScene from '../components/RobotScene';
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Policy Playground — SO-101</title>
+  <link rel="stylesheet" href="/styles/global.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <span class="logo">⬡</span>
+      <span class="app-title">Policy Playground</span>
+      <span class="app-sub">LeRobot SO-101</span>
+    </div>
+    <div class="header-right">
+      <span class="axis-legend">
+        <span class="axis x">X</span> Forward &nbsp;
+        <span class="axis y">Y</span> Left &nbsp;
+        <span class="axis z">Z</span> Up &nbsp;(ROS)
+      </span>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <RobotScene client:only="react" />
+  </main>
+</body>
+</html>
